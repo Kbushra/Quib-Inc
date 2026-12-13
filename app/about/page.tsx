@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "A website to give updates on Quib Inc. and its affiliated Mediaocre Games, providing their content.",
+  description: "A website to give updates on Quib Inc. and co.",
 };
 
 export default function AboutPage() {
@@ -11,36 +11,33 @@ export default function AboutPage() {
     <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
       <div className="mb-14 grid gap-10 border-b-2 border-ink pb-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
         <div>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl">Quib Inc.</h1>
-          <p className="mt-6 max-w-2xl text-lg text-muted">
-            Quib Inc. is an organisation managed by Aaqib Choudhury. We build jam games, original soundtracks,
-            and interactive web projects with a focus on creativity and learning.
-          </p>
-        </div>
-        <div className="border-2 border-ink bg-paper shadow-pixel">
-          <img src="/og-image.png" alt="Quib Inc. homepage" className="w-full" />
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl">Quib Inc.</h1>
+            <p className="mt-6 max-w-2xl text-lg text-muted">
+                Quib Inc. is a small team mainly by Aaqib Choudhury. We build jam games, as well as longer term projects,
+                and we participate within larger groups as well.
+            </p>
         </div>
       </div>
 
       <div className="grid gap-6 md:grid-cols-3">
         <Link href="/" className="group border-2 border-ink bg-paper p-6 shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg">
-          <h2 className="text-2xl">Quib Inc.</h2>
-          <p className="mt-3 text-sm text-muted">Quib Inc. is an organisation managed by Aaqib Choudhury.</p>
+            <h2 className="text-2xl">Quib Inc.</h2>
+            <p className="mt-3 text-sm text-muted">You know us already! (:</p>
         </Link>
         <Link href="/mediaocre" className="group border-2 border-ink bg-paper p-6 shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg">
-          <h2 className="text-2xl">Mediaocre Games</h2>
-          <p className="mt-3 text-sm text-muted">Quib Inc. collaborates with Mediaocre Games on larger team projects, including original concepts and indie fangames.</p>
+            <h2 className="text-2xl">Mediaocre Games</h2>
+            <p className="mt-3 text-sm text-muted">Quib Inc. collaborates with Mediaocre Games on larger team projects, including original concepts and indie fangames.</p>
         </Link>
         <Link href="/team-thorn" className="group border-2 border-ink bg-paper p-6 shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg">
-          <h2 className="text-2xl">Team Thorn</h2>
-          <p className="mt-3 text-sm text-muted">Team Thorn is a recent organisation that members of Quib Inc. has joined, working mainly on Floweytale.</p>
+            <h2 className="text-2xl">Team Thorn</h2>
+            <p className="mt-3 text-sm text-muted">Team Thorn is a recent organisation that members of Quib Inc. has joined, working mainly on Floweytale.</p>
         </Link>
       </div>
 
       <div className="mt-20 border-2 border-ink bg-accent-soft p-8 shadow-pixel sm:p-12">
         <h2 className="text-3xl sm:text-4xl">Contact Quib Inc.</h2>
         <p className="mt-4 max-w-xl text-base text-muted">
-          Reach out through social channels or send a direct message using the contact form.
+            Reach out through social channels or send a direct message using the contact form.
         </p>
         <Link
           href="/contact"

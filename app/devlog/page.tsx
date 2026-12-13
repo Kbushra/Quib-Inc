@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DevlogArticle from "@/components/devlog-article";
-import { devlog } from "@/lib/site";
+import { devlogs } from "@/lib/devlogs";
 
 export const metadata: Metadata = {
   title: "Devlog",
@@ -17,7 +17,7 @@ export default function DevlogPage() {
         </p>
       </div>
       <div className="flex flex-col gap-10">
-        {devlog.map((post) => (
+        {devlogs.map((post) => (
           <DevlogArticle key={post.slug} post={post} />
         ))}
       </div>

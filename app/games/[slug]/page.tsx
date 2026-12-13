@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import GameEmbed from "@/components/game-embed";
 import { PixelSpark } from "@/components/pixel-decor";
-import { games, getGame } from "@/lib/site";
+import { games, getGame } from "@/lib/games";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -40,13 +40,13 @@ export default async function GamePage({ params }: Params) {
 
   return (
     <article className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-      <Link href="/games" className="inline-flex min-h-11 items-center text-sm lowercase no-underline transition-colors duration-150 hover:text-accent-ink">
+      <Link href="/games" className="inline-flex min-h-11 items-center text-sm  no-underline transition-colors duration-150 hover:text-accent-ink">
         Project Games
       </Link>
 
       <header className="mt-8 grid gap-9 border-b-2 border-ink pb-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
         <div>
-          <span className="inline-block bg-accent-soft px-3 py-1.5 text-xs lowercase">{game.tag}</span>
+          <span className="inline-block bg-accent-soft px-3 py-1.5 text-xs ">{game.tag}</span>
           <h1 className="mt-5 text-5xl sm:text-6xl lg:text-7xl">{game.name}</h1>
         </div>
         <div className="border-2 border-ink bg-paper shadow-pixel">
@@ -74,7 +74,7 @@ export default async function GamePage({ params }: Params) {
             {game.itch && <ActionLink href={game.itch} external>itch.io page</ActionLink>}
             {game.download && <ActionLink href={game.download}>download .zip</ActionLink>}
           </div>
-          {game.studio === "mediaocre" && (
+          {game.studio === "mediaocre-games" && (
             <p className="mt-8 border-l-4 border-accent pl-4 text-sm text-muted">
               Quib Inc. collaborates with <Link href="/mediaocre" className="text-ink underline decoration-accent decoration-2 underline-offset-4">Mediaocre Games</Link> on larger team projects, including original concepts and indie fangames.
             </p>

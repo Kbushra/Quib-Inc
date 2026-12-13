@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { games } from "@/lib/site";
+import { games } from "@/lib/games";
 
 const base = "https://quibinc.dpdns.org";
 

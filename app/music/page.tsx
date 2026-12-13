@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import MusicCard from "@/components/music-card";
-import { tracks } from "@/lib/site";
+import { tracks } from "@/lib/tracks";
 
 export const metadata: Metadata = {
   title: "Music",
@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 };
 
 export default function MusicPage() {
-  const quib = tracks.filter((track) => track.studio === "quib");
-  const team = tracks.filter((track) => track.studio === "mediaocre");
+  const quib = tracks.filter((track) => track.studio === "quib-inc");
+  const team = tracks.filter((track) => track.studio === "mediaocre-games");
 
   return (
     <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">

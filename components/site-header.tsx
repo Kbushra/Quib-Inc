@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { navLinks } from "@/lib/site";
+import { navLinks } from "@/lib/misc";
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -11,15 +11,15 @@ export default function SiteHeader() {
 
   return (
     <header className="relative z-50 border-b-2 border-ink bg-paper">
-      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <Link
           href="/"
           onClick={() => setOpen(false)}
           className="group flex items-center gap-3 no-underline"
         >
-          <span className="block h-4 w-4 shrink-0 bg-accent transition-transform duration-150 group-hover:rotate-90" aria-hidden="true" />
+          <img className="h-8 w-8 shrink-0" src="/favicon.apng" aria-hidden="true" />
           <span className="flex flex-col">
-            <span className="font-display text-2xl leading-none">quib inc.</span>
+            <span className="font-display text-2xl leading-none">Quib Inc.</span>
             <span className="mt-1 text-xs leading-none text-muted">Games, Music, Websites</span>
           </span>
         </Link>
@@ -32,7 +32,7 @@ export default function SiteHeader() {
                 key={link.href}
                 href={link.href}
                 aria-current={active ? "page" : undefined}
-                className={`relative py-2 text-sm lowercase no-underline transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-200 hover:after:scale-x-100 ${active ? "text-accent-ink after:scale-x-100" : "text-ink hover:text-accent-ink"}`}
+                className={`relative py-2 text-sm  no-underline transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-200 hover:after:scale-x-100 ${active ? "text-accent-ink after:scale-x-100" : "text-ink hover:text-accent-ink"}`}
               >
                 {link.label}
               </Link>

@@ -37,7 +37,7 @@ export default function GameEmbed({ src, title }: { src: string; title: string }
         <button
           type="button"
           onClick={() => frame.current?.requestFullscreen?.()}
-          className="mt-3 border-2 border-ink bg-paper px-4 py-2 text-sm lowercase shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 active:translate-y-0"
+          className="mt-3 border-2 border-ink bg-paper px-4 py-2 text-sm  shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 active:translate-y-0"
         >
           fullscreen
         </button>

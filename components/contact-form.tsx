@@ -47,18 +47,18 @@ export default function ContactForm({ destination, label }: Props) {
   }
 
   const fields: { key: keyof typeof values; label: string; type?: string; multiline?: boolean }[] = [
-    { key: "name", label: "your name" },
-    { key: "email", label: "your email", type: "email" },
-    { key: "subject", label: "subject (optional)" },
-    { key: "content", label: "message", multiline: true },
+    { key: "name", label: "Name" },
+    { key: "email", label: "Email", type: "email" },
+    { key: "subject", label: "Subject (optional)" },
+    { key: "content", label: "Message", multiline: true },
   ];
 
   return (
     <form onSubmit={submit} noValidate className="flex flex-col gap-5">
-      <p className="font-display text-xl lowercase">{label}</p>
+      <p className="font-display text-xl ">{label}</p>
       {fields.map((field) => (
         <div key={field.key} className="flex flex-col gap-2">
-          <label htmlFor={`field-${field.key}`} className="text-sm lowercase text-muted">
+          <label htmlFor={`field-${field.key}`} className="text-sm  text-muted">
             {field.label}
           </label>
           {field.multiline ? (
@@ -96,7 +96,7 @@ export default function ContactForm({ destination, label }: Props) {
         disabled={status === "sending"}
         className="self-start border-2 border-ink bg-accent px-6 py-3 font-display text-base text-ink shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg active:translate-y-0 disabled:cursor-wait disabled:opacity-60"
       >
-        {status === "sending" ? "sending..." : "send message"}
+        {status === "sending" ? "Sending..." : "Send message"}
       </button>
       {message && (
         <p role="status" aria-live="polite" className="text-sm text-mint">

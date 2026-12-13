@@ -56,7 +56,7 @@ export default function TeamThornPage() {
       </div>
 
       <div className="mt-20 flex flex-col gap-6 border-t-2 border-ink pt-12 sm:flex-row sm:items-center sm:justify-between">
-        <Link href="/mediaocre" className="inline-flex min-h-11 items-center border-b-2 border-ink text-sm lowercase no-underline transition-colors duration-150 hover:border-accent hover:text-accent-ink">
+        <Link href="/mediaocre" className="inline-flex min-h-11 items-center border-b-2 border-ink text-sm  no-underline transition-colors duration-150 hover:border-accent hover:text-accent-ink">
           Mediaocre Games
         </Link>
       </div>

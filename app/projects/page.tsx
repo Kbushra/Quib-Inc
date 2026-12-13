@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PixelSpark } from "@/components/pixel-decor";
-import { projects } from "@/lib/site";
+import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "Web projects",

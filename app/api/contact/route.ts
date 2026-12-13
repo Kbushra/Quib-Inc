@@ -1,4 +1,4 @@
-import { emails } from "@/lib/site";
+import { emails } from "@/lib/misc";
 
 const WINDOW_MS = 60_000;
 const MAX_PER_WINDOW = 5;
@@ -59,8 +59,8 @@ function clean(value: unknown, max: number, keepNewlines = false) {
 }
 
 function tokenFor(destination: unknown) {
-  if (destination === emails.quib) return process.env.EMAIL_KEY_AAQIB;
-  if (destination === emails.mediaocre) return process.env.EMAIL_KEY_MEDIAOCRE;
+  if (destination === emails.quib_inc) return process.env.EMAIL_KEY_AAQIB;
+  if (destination === emails.mediaocre_games) return process.env.EMAIL_KEY_MEDIAOCRE;
   return undefined;
 }
 
@@ -83,7 +83,7 @@ export async function POST(request: Request) {
     return Response.json({ message: "Could not read that message." }, { status: 400 });
   }
 
-  const knownRecipient = body.dest === emails.quib || body.dest === emails.mediaocre;
+  const knownRecipient = body.dest === emails.quib_inc || body.dest === emails.mediaocre_games;
   if (!knownRecipient) {
     return Response.json({ message: "Unknown recipient." }, { status: 400 });
   }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { navLinks, socials } from "@/lib/site";
+import { socials } from "@/lib/misc";
 
 export default function SiteFooter() {
   return (
@@ -7,7 +7,7 @@ export default function SiteFooter() {
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <p className="font-display text-5xl leading-none">quib inc.</p>
+            <p className="font-display text-5xl leading-none">Quib Inc.</p>
             <div className="mt-6 flex flex-wrap gap-4">
               {socials.map((social) => (
                 <a
@@ -25,30 +25,22 @@ export default function SiteFooter() {
           </div>
 
           <div>
-            <ul className="mt-5 flex flex-col gap-3">
-              {navLinks.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm lowercase text-paper/80 no-underline transition-colors duration-150 hover:text-accent">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <a className="transition-colors duration-150 hover:text-accent" href="#main">Back to top</a>
           </div>
 
           <div>
             <ul className="mt-5 flex flex-col gap-3">
               <li>
-                <Link href="/mediaocre" className="text-sm lowercase text-paper/80 no-underline transition-colors duration-150 hover:text-accent">mediaocre games</Link>
+                <Link href="/mediaocre" className="text-sm  text-paper/80 no-underline transition-colors duration-150 hover:text-accent">Mediaocre Games</Link>
               </li>
               <li>
-                <Link href="/team-thorn" className="text-sm lowercase text-paper/80 no-underline transition-colors duration-150 hover:text-accent">team thorn</Link>
+                <Link href="/team-thorn" className="text-sm  text-paper/80 no-underline transition-colors duration-150 hover:text-accent">Team Thorn</Link>
               </li>
               <li>
-                <a href="mailto:aaqibchoudhury3@gmail.com" className="text-sm lowercase text-paper/80 no-underline transition-colors duration-150 hover:text-accent">email quib inc.</a>
+                <a href="mailto:aaqibchoudhury3@gmail.com" className="text-sm  text-paper/80 no-underline transition-colors duration-150 hover:text-accent">Email Quib Inc.</a>
               </li>
               <li>
-                <a href="mailto:undertemtheshitpost@gmail.com" className="text-sm lowercase text-paper/80 no-underline transition-colors duration-150 hover:text-accent">email mediaocre</a>
+                <a href="mailto:undertemtheshitpost@gmail.com" className="text-sm  text-paper/80 no-underline transition-colors duration-150 hover:text-accent">Email Mediaocre Games</a>
               </li>
             </ul>
           </div>

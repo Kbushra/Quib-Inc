@@ -3,7 +3,8 @@ import Link from "next/link";
 import GameCard from "@/components/game-card";
 import MusicCard from "@/components/music-card";
 import SectionHeading from "@/components/section-heading";
-import { games, tracks } from "@/lib/site";
+import { games } from "@/lib/games";
+import { tracks } from "@/lib/tracks";
 
 export const metadata: Metadata = {
   title: "Mediaocre Games",
@@ -17,15 +18,15 @@ const teamImages = [
 ];
 
 export default function MediaocrePage() {
-  const teamGames = games.filter((game) => game.studio === "mediaocre");
-  const teamTracks = tracks.filter((track) => track.studio === "mediaocre");
+  const teamGames = games.filter((game) => game.studio === "mediaocre-games");
+  const teamTracks = tracks.filter((track) => track.studio === "mediaocre-games");
 
   return (
     <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
       <div className="mb-12 border-b-2 border-ink pb-9">
         <h1 className="text-5xl sm:text-6xl lg:text-7xl">Mediaocre Games</h1>
         <p className="mt-5 max-w-2xl text-lg text-muted">
-          Quib Inc. collaborates with Mediaocre Games on larger team projects, including original concepts and indie fangames.
+          Mediaocre Games works on larger team projects, mainly being UTDR fangames.
         </p>
       </div>
 
@@ -66,7 +67,7 @@ export default function MediaocrePage() {
       </div>
 
       <div className="mt-20">
-        <SectionHeading note="Current music consists only of jam entries, with the current Undertem OST set to release in the near future.">
+        <SectionHeading note="Current music consists of a jam game and unfinished Undertem OST.">
           Project Music
         </SectionHeading>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -85,7 +86,7 @@ export default function MediaocrePage() {
           href="/contact"
           className="mt-7 inline-flex min-h-12 items-center justify-center border-2 border-ink bg-accent px-6 py-3 font-display text-base text-ink shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg active:translate-y-0"
         >
-          contact mediaocre
+          Contact Mediaocre Games
         </Link>
       </div>
     </section>

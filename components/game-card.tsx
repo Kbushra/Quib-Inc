@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Game } from "@/lib/site";
+import type { Game } from "@/lib/games";
 
 export default function GameCard({ game, priority = false }: { game: Game; priority?: boolean }) {
   return (
@@ -9,9 +9,6 @@ export default function GameCard({ game, priority = false }: { game: Game; prior
     >
       <div className="flex items-center justify-between gap-3 border-b-2 border-ink px-3 py-2">
         <span className="truncate font-display text-base leading-none">{game.name}</span>
-        <span className="shrink-0 bg-accent-soft px-2 py-1 text-[10px] leading-none text-ink">
-          {game.studio === "mediaocre" ? "team" : "solo"}
-        </span>
       </div>
       <div className="aspect-[16/9] overflow-hidden bg-line">
         <img

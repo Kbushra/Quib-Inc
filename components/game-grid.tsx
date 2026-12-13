@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import GameCard from "@/components/game-card";
-import type { Game } from "@/lib/site";
+import type { Game } from "@/lib/games";
 
 const filters = [
   { id: "all", label: "all games" },
@@ -21,7 +21,7 @@ function matches(game: Game, filter: FilterId) {
     case "prototype":
       return /prototype/i.test(game.tag);
     case "team":
-      return game.studio === "mediaocre";
+      return game.studio === "mediaocre-games";
     case "school":
       return /school/i.test(game.tag);
     default:
@@ -44,7 +44,7 @@ export default function GameGrid({ games }: { games: Game[] }) {
               type="button"
               aria-pressed={selected}
               onClick={() => setActive(filter.id)}
-              className={`min-h-11 border-2 border-ink px-4 py-2 text-sm lowercase shadow-[3px_3px_0_0_var(--color-line)] transition-[transform,background-color] duration-150 hover:-translate-y-0.5 active:translate-y-0 ${selected ? "bg-accent text-ink" : "bg-paper text-ink"}`}
+              className={`min-h-11 border-2 border-ink px-4 py-2 text-sm  shadow-[3px_3px_0_0_var(--color-line)] transition-[transform,background-color] duration-150 hover:-translate-y-0.5 active:translate-y-0 ${selected ? "bg-accent text-ink" : "bg-paper text-ink"}`}
             >
               {filter.label}
             </button>
@@ -57,8 +57,8 @@ export default function GameGrid({ games }: { games: Game[] }) {
           <GameCard key={game.slug} game={game} priority={index === 0} />
         ))}
       </div>
-      <p aria-live="polite" className="mt-8 text-sm lowercase text-muted">
-        showing {shown.length} of {games.length} games
+      <p aria-live="polite" className="mt-8 text-sm  text-muted">
+        Showing {shown.length} of {games.length} games
       </p>
     </div>
   );
