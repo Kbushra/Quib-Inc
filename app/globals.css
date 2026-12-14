@@ -76,6 +76,15 @@
   }
 }
 
+#devlog a {
+    text-decoration: underline;
+    transition: color 0.1s ease-out;
+}
+
+#devlog a:hover {
+    color: var(--color-accent)
+}
+
 @utility pixel-frame {
   border: 2px solid var(--color-ink);
   box-shadow: var(--shadow-pixel);

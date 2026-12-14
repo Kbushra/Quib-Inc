@@ -28,8 +28,7 @@ export const april_2026: DevlogPost = {
         <img className="w-120" src="/assets/images/realdemo3.png" alt="Ruins 3"/>
         <br/>
         <p>
-            So play the game now! Available at <a href="https://keepchatting.itch.io/realundertem">Itch.io</a> or
-            <a href="https://gamejolt.com/games/undertem/1059876"> Gamejolt</a>.
+            So play the game now! Available at <a href="https://keepchatting.itch.io/realundertem">Itch.io</a> or <a href="https://gamejolt.com/games/undertem/1059876">Gamejolt</a>.
         </p>
     </div>
 };

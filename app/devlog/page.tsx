@@ -16,7 +16,7 @@ export default function DevlogPage() {
           Project updates, progress checks and development logs from Quib Inc. and partner teams.
         </p>
       </div>
-      <div className="flex flex-col gap-10">
+      <div id="devlog" className="flex flex-col gap-10">
         {devlogs.map((post) => (
           <DevlogArticle key={post.slug} post={post} />
         ))}

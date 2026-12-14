@@ -71,5 +71,12 @@ export const tracks: Track[] = [
         composer: "Krys",
         youtube: "4a7et55J8xk",
         studio: "mediaocre-games",
+    },
+    {
+        title: "Funding Spree",
+        game: "Undertem (Funddertem mode)",
+        composer: "Krys",
+        youtube: "UQ11f9j9KiA",
+        studio: "mediaocre-games",
     }
 ];

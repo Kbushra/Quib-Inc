@@ -19,9 +19,7 @@ export const july_august_2026: DevlogPost = {
             It features a variety of new mechanics to differentiate it from just an RPG, and working on the team has been a blast,
             given their kindness and the amount of progress that was so quickly done throughout just a few months.
             <br/>
-            We'll soon be sending out a teaser, but if you want to see their
-            <a href="https://gamejolt.com/games/Determination/922941">Gamejolt page</a> or their new era
-            <a href="https://www.reddit.com/r/Undertale/comments/1uablum/introducing_the_new_era_of_floweytale/">Reddit post</a>,
+            We'll soon be sending out a teaser, but if you want to see their <a href="https://gamejolt.com/games/Determination/922941">Gamejolt page</a> or their new era <a href="https://www.reddit.com/r/Undertale/comments/1uablum/introducing_the_new_era_of_floweytale/">Reddit post</a>,
             you can do so.
             We've been having a lot of fun messing around on a certain cutscene...
             <br/>
