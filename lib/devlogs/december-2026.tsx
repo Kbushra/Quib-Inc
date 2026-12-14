@@ -17,11 +17,11 @@ export const december_2026: DevlogPost = {
             Since then, I've made a few changes to help with public presence and the help that we offer.
             I created a new <a href="https://newhome-studios-bot.vercel.app">Discord bot</a> to help with gathering info about it,
             and hosted a <a href="https://itch.io/jam/newhome-private-autumn-jam-2026">game jam</a> to get us to do something new for a bit! My submission is Sweet Echos, purposefully misspelt of course.
-            I also introduced forums on the <a href="https://discord.gg/ZmUPheWcs2">Discord server</a> to compile resources on certain skills, and am continuing an inactive animated show,
-            with its own <a href="https://discord.gg/9qFx43sUUs">community server</a> to go with.
+            I also introduced forums on the <a href="https://discord.gg/ZmUPheWcs2">Discord server</a> to compile resources on certain skills, and am rebooting the once inactive animated show,
+            Hometown, with its own <a href="https://discord.gg/9qFx43sUUs">community server</a> to go with.
             <br/>
             <br/>
-            Images of hometown info and assets from projects can be seen below. It's amazing what the community's been up to!
+            Images of Hometown info and assets from projects can be seen below. It's amazing what the community's been up to!
         </p>
         <br/>
         <img src="/assets/images/hometown.png"/>
