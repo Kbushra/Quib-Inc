@@ -1,23 +1,24 @@
 import type { MetadataRoute } from "next";
 import { games } from "@/lib/games";
 
-const base = "https://quibinc.dpdns.org";
+function Page(path: string, priority: number)
+{
+    const base = "https://quibinc.dpdns.org";
+    return {
+        url: `${base}${path}`,
+        lastModified: new Date(),
+        changeFrequency: "monthly" as const,
+        priority
+    };
+}
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/games", "/music", "/projects", "/devlog", "/about", "/contact", "/mediaocre", "/team-thorn"];
+export default function sitemap(): MetadataRoute.Sitemap
+{
+    const pages = ["/games", "/music", "/projects", "/devlog", "/about", "/contact", "/mediaocre", "/team-thorn"];
 
-  return [
-    ...pages.map((path) => ({
-      url: `${base}${path}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: path === "" ? 1 : 0.7,
-    })),
-    ...games.map((game) => ({
-      url: `${base}/games/${game.slug}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-  ];
+    return [
+        Page("", 1),
+        ...pages.map((path) => Page(path, 0.7)),
+        ...games.map((game) => Page(`/games/${game.slug}`, 0.6))
+    ];
 }

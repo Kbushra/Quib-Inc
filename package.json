@@ -3,10 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "build-dev": "next build && next dev"
+    "start": "next build && next start",
+    "dev": "next build && next dev"
   },
   "dependencies": {
     "next": "^16.4.6",

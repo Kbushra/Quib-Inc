@@ -27,7 +27,7 @@ export const projects: Project[] = [
   {
     name: "Screensaver",
     image: "/assets/images/screensaver.png",
-    href: "/showcase/screensaver/index.html",
+    href: "/projects/screensaver/index.html",
     external: false,
   },
 ];
