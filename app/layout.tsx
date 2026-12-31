@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { DM_Sans, Pixelify_Sans } from "next/font/google";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
-import "./globals.css";
+import "./_style/style.css";
 
 const pixel = Pixelify_Sans({
   subsets: ["latin"],

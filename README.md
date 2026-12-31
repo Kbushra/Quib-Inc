@@ -2,21 +2,24 @@
 
 Games, websites and other stuff that I get involved in.
 
+# Setting up the project
+
 Upon opening the project, run ``npm i``.
 Test using ``npm run dev``.
 Start using ``npm run start``.
 
 The website will be available at [http://localhost:3000](http://localhost:3000).
 
-## Contact forms
+# Backend
 
 The forms post to `/api/contact`, which forwards mail through postmail. Copy `.env.example` to `.env.local` and fill in the tokens for local development, or update the environment variables in Vercel for deployment.
 
-## Where things live
+# Paths
 
-- `app/` — routes, metadata and the global design system (`app/globals.css`)
+- `app/` — routes and metadata
+- `app/api/` - backend routes
 - `components/` — shared UI
-- `lib/site.ts` — all games, tracks, projects, devlog entries and contact details
-- `public/assets/` — artwork and videos
-- `public/games/` — browser-playable game builds and downloads
+- `lib/` — shared data and functions between scripts
+- `public/assets/` — audio, images and videos
+- `public/games/` — browser and pc builds
 - `public/projects/` — standalone projects
