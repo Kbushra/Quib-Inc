@@ -1,5 +1,5 @@
 import { emails } from "@/lib/misc";
-import { RateLimiter, hasValidOrigin, clean } from "@/lib/utils.js";
+import { RateLimiter, hasValidOrigin, clean } from "@/lib/utils";
 
 const rateLimiter = new RateLimiter(60000, 5, 5000);
 
