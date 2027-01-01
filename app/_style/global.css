@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-/* One system: colour, type, elevation and motion all come from here. */
 @theme
 {
     --color-canvas: #f7f2e8;
@@ -20,8 +19,10 @@
     --font-body: var(--font-dm), "DM Sans", sans-serif;
 
     --shadow-pixel: 4px 4px 0 0 var(--color-ink);
-    --shadow-pixel-lg: 7px 7px 0 0 var(--color-ink);
+    --shadow-pixel-offset: 7px 7px 0 0 var(--color-ink);
     --shadow-pixel-accent: 4px 4px 0 0 var(--color-accent);
+
+    --spacing: 4px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -39,7 +40,7 @@
 }
 
 html, body { overflow-x: clip; }
-html { scroll-behavior: smooth; }
+html { --data-scroll-behavior: smooth; }
 body
 {
     background: var(--color-canvas);

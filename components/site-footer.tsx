@@ -1,3 +1,5 @@
+'use client'
+
 import Link from "next/link";
 import { socials } from "@/lib/misc";
 
@@ -25,7 +27,8 @@ export default function SiteFooter() {
           </div>
 
           <div>
-            <a className="transition-colors duration-150 hover:text-accent" href="#main">Back to top</a>
+            <a className="transition-colors duration-150 hover:text-accent" href="#"
+            onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>Back to top</a>
           </div>
 
           <div>

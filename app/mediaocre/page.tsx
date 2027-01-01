@@ -76,19 +76,6 @@ export default function MediaocrePage() {
           ))}
         </div>
       </div>
-
-      <div className="mt-20 border-2 border-ink bg-accent-soft p-8 shadow-pixel sm:p-12">
-        <h2 className="text-3xl sm:text-4xl">Contact Mediaocre Games</h2>
-        <p className="mt-4 max-w-xl text-base text-muted">
-          Reach the team through social channels or use the direct email form for enquiries into our projects.
-        </p>
-        <Link
-          href="/contact"
-          className="mt-7 inline-flex min-h-12 items-center justify-center border-2 border-ink bg-accent px-6 py-3 font-display text-base text-ink shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg active:translate-y-0"
-        >
-          Contact Mediaocre Games
-        </Link>
-      </div>
     </section>
   );
 }
