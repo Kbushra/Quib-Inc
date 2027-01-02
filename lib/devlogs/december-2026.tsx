@@ -24,20 +24,20 @@ export const december_2026: DevlogPost = {
             Images of Hometown info and assets from projects can be seen below. It's amazing what the community's been up to!
         </p>
         <br/>
-        <img src="/assets/images/hometown.png"/>
+        <img src="/assets/devlogs/december2026/hometown.png"/>
         <br/>
-        <img src="/assets/images/rb-storyshift.png"/>
+        <img src="/assets/devlogs/december2026/rb-storyshift.png"/>
         <br/>
-        <img src="/assets/images/poltergeist.jpg"/>
+        <img src="/assets/devlogs/december2026/poltergeist.jpg"/>
         <br/>
-        <img src="/assets/images/ut-fractured.webp"/>
+        <img src="/assets/devlogs/december2026/ut-fractured.webp"/>
         <br/>
         <p>
             Undertem also has a new banner now!
             It has some new characters, some being part of the Resistance against the Temmie dictatorship, and some being subjected to a terrible, tormenting fate... specifically the guy next to the Temmie...
         </p>
         <br/>
-        <img src="/assets/images/undertem-new-banner.png"/>
+        <img src="/assets/devlogs/december2026/undertem-new-banner.png"/>
         <br/>
         <p>
             Oh, and I'm doing a commission now! A friend just decided to give me one so yeah.

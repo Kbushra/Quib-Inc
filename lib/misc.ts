@@ -1,10 +1,10 @@
 export type Studio = "quib-inc" | "mediaocre-games" | "team-thorn" | "other";
 
 export const socials = [
-    { name: "discord", label: "Discord", href: "https://discordapp.com/users/1209583285215436871", icon: "/assets/images/discord.png" },
-    { name: "youtube", label: "YouTube", href: "https://www.youtube.com/@keepmaking-ane", icon: "/assets/images/youtube.png" },
-    { name: "itch", label: "itch.io", href: "https://keepchatting.itch.io/", icon: "/assets/images/itch.png" },
-    { name: "gmail", label: "Email", href: "mailto:aaqibchoudhury3@gmail.com", icon: "/assets/images/gmail.png" }
+    { name: "discord", label: "Discord", href: "https://discordapp.com/users/1209583285215436871", icon: "/assets/socials/discord.png" },
+    { name: "youtube", label: "YouTube", href: "https://www.youtube.com/@keepmaking-ane", icon: "/assets/socials/youtube.png" },
+    { name: "itch", label: "itch.io", href: "https://keepchatting.itch.io/", icon: "/assets/socials/itch.png" },
+    { name: "gmail", label: "Email", href: "mailto:aaqibchoudhury3@gmail.com", icon: "/assets/socials/gmail.png" }
 ];
 
 export const emails = {

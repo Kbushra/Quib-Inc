@@ -12,7 +12,7 @@ export default function ContactPage()
 {
     return <section className="mx-auto max-w-6xl px-5 pt-16 sm:px-8">
         <div className="mb-12 border-b-2 border-ink pb-9">
-            <h1 className="heading-text">Contact Quib Inc.</h1>
+            <h1 className="heading-text">Contact</h1>
             <p className="body-text">
                 Contact us through socials or send an email using the forms.
             </p>

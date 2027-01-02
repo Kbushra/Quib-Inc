@@ -21,7 +21,7 @@ export const jan_feb_2026: DevlogPost = {
         </p>
         <br/>
         <video controls>
-            <source src="/assets/videos/ruins-intro.mp4" type="video/mp4"/>
+            <source src="/assets/devlogs/janfeb2026/ruins-intro.mp4" type="video/mp4"/>
             The Ruins entrance in-game
         </video>
         <br/>
@@ -33,7 +33,7 @@ export const jan_feb_2026: DevlogPost = {
         </p>
         <br/>
         <video controls>
-            <source src="/assets/videos/pathfinding.mp4" type="video/mp4"/>
+            <source src="/assets/devlogs/janfeb2026/pathfinding.mp4" type="video/mp4"/>
             Wander/pathfinding AI
         </video>
         <br/>
@@ -48,6 +48,6 @@ export const jan_feb_2026: DevlogPost = {
             <br/>
             Sneezing off.
         </p>
-        <img src="/assets/images/sneeze.gif" alt="Sneezing magnet"/>
+        <img src="/assets/devlogs/janfeb2026/sneeze.gif" alt="Sneezing magnet"/>
     </div>
 };

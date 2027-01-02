@@ -12,9 +12,9 @@ export const metadata: Metadata =
 
 const teamImages =
 [
-    { src: "/assets/images/undertem-ruins-cover.webp", alt: "Undertem Ruins soundtrack cover" },
-    { src: "/assets/images/funddertem-cover.png", alt: "Funddertem artwork" },
-    { src: "/assets/images/undertem-guards.png", alt: "Undertem guards artwork" },
+    { src: "/assets/mediaocre-games/undertem-ruins-cover.webp", alt: "Undertem Ruins soundtrack cover" },
+    { src: "/assets/mediaocre-games/undertemmodes/funddertem-cover.png", alt: "Funddertem artwork" },
+    { src: "/assets/mediaocre-games/undertem-guards.png", alt: "Undertem guards artwork" },
 ];
 
 export default function MediaocrePage()
@@ -56,7 +56,7 @@ export default function MediaocrePage()
         </div>
 
         <div className="mt-20">
-            <h1 className="heading-text">Project Games</h1>
+            <h1 className="heading-text">Games</h1>
             <p className="body-text mb-4">Undertem modes and small jam games.</p>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {teamGames.map((game) =>
@@ -66,7 +66,7 @@ export default function MediaocrePage()
         </div>
 
         <div className="mt-20">
-            <h1 className="heading-text">Project Music</h1>
+            <h1 className="heading-text">Music</h1>
             <p className="body-text mb-4">Songs for jam games, and an unfinished Undertem OST.</p>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {teamTracks.map((track) =>

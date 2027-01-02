@@ -13,7 +13,7 @@ export const july_august_2026: DevlogPost = {
             The full game will span multiple playthroughs and slowly give you more access to routes that you can play through as Flowey.
         </p>
         <br/>
-        <img src="/assets/images/floweytale-battle.png" alt="Floweytale battle against Smugsworth"/>
+        <img src="/assets/team-thorn/floweytale-battle.png" alt="Floweytale battle against Smugsworth"/>
         <br/>
         <p>
             It features a variety of new mechanics to differentiate it from just an RPG, and working on the team has been a blast,
@@ -30,7 +30,7 @@ export const july_august_2026: DevlogPost = {
         </p>
         <br/>
         <video controls>
-            <source src="/assets/videos/dropem.mp4"/>
+            <source src="/assets/devlogs/julyaugust2026/dropem.mp4"/>
             Drop Em
         </video>
         <br/>

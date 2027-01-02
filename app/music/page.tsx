@@ -15,7 +15,7 @@ export default function MusicPage()
 
     return <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
         <div className="mb-12 border-b-2 border-ink pb-9">
-            <h1 className="heading-text">Project Music</h1>
+            <h1 className="heading-text">Music</h1>
             <p className="body-text">
                 Listen to tracks and OST pieces composed for our games.
             </p>
@@ -28,13 +28,11 @@ export default function MusicPage()
             )}
         </div>
 
-        <div className="mt-16 border-t-2 border-ink pt-12">
-            <h2 className="text-3xl">Mediaocre Games</h2>
-            <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {team.map((track) =>
-                <MusicCard key={track.youtube} track={track} />
-            )}
-            </div>
+        <h2 className="mt-16 border-t-2 border-ink pt-12 text-3xl">Mediaocre Games</h2>
+        <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {team.map((track) =>
+            <MusicCard key={track.youtube} track={track} />
+        )}
         </div>
     </section>;
 }

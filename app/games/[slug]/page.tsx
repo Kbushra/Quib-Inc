@@ -59,7 +59,7 @@ export default async function GamePage({ params }: Params)
         {
             game.gallery && game.gallery.length > 0 &&
             <section className="mt-16 border-t-2 border-ink pt-12">
-                <h2 className="text-3xl">Screenshots</h2>
+                <h2 className="text-3xl">Gallery</h2>
                 <div className="mt-6 grid gap-5 sm:grid-cols-2">
                     {game.gallery.map((image) => 
                     <div key={image} className="border-2 border-ink bg-paper shadow-pixel">

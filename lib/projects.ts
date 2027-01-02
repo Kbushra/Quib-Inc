@@ -8,25 +8,25 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "Newhome Studios",
-    image: "/assets/images/newhomestudios.png",
+    image: "/assets/projects/newhomestudios.png",
     href: "https://newhomestudios.neocities.org/",
     external: true,
   },
   {
     name: "Floweytale",
-    image: "/assets/images/floweytale-website.png",
+    image: "/assets/projects/floweytale-website.png",
     href: "https://floweytale.org/",
     external: true,
   },
   {
     name: "User Manager",
-    image: "/assets/images/user-manager.png",
+    image: "/assets/projects/user-manager.png",
     href: "https://quib-inc-user-manager.vercel.app/",
     external: true,
   },
   {
     name: "Screensaver",
-    image: "/assets/images/screensaver.png",
+    image: "/assets/projects/screensaver.png",
     href: "/projects/screensaver/index.html",
     external: false,
   },

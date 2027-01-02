@@ -18,7 +18,8 @@ export default function GameEmbed({ src, title, width, height }: { src: string; 
                         title={title}
                         allow="autoplay; fullscreen"
                         allowFullScreen
-                        className="border-0 bg-night w-1/1 h-1/1"
+                        className="border-0 bg-night w-1/1 h-1/1 overflow-clip"
+                        scrolling="no"
                     />
                     :
                     <div className={"absolute inset-0 flex flex-col items-center justify-center gap-4 bg-night p-6 text-center text-paper"}>
