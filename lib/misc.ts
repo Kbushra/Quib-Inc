@@ -1,4 +1,4 @@
-export type Studio = "quib-inc" | "mediaocre-games" | "team-thorn";
+export type Studio = "quib-inc" | "mediaocre-games" | "team-thorn" | "other";
 
 export const socials = [
     { name: "discord", label: "Discord", href: "https://discordapp.com/users/1209583285215436871", icon: "/assets/images/discord.png" },

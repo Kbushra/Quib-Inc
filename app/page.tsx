@@ -1,5 +1,5 @@
 import Link from "next/link";
-import GameCard from "@/components/game-card";
+import Card from "@/components/card";
 import FeaturedGames from "@/components/featured-games";
 import MusicCard from "@/components/music-card";
 import { devlogs } from "@/lib/devlogs";
@@ -61,7 +61,7 @@ export default function HomePage() {
                 </Link>
             </div>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                {moreGames.map((game) => <GameCard key={game.slug} game={game} />)}
+                {moreGames.map((game) => <Card key={game.slug} link={`/games/${game.slug}`} name={game.name} cover={game.cover} />)}
             </div>
         </section>
 

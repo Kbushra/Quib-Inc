@@ -108,9 +108,9 @@ export default function ContactForm({ destination, label }: { destination: strin
     ];
 
     return (
-        <form onSubmit={submit} noValidate className="flex flex-col gap-5">
+        <form onSubmit={submit} noValidate className="flex flex-col gap-5 border-2 border-ink bg-paper p-6 shadow-pixel sm:p-8">
             <p className="font-display text-xl ">{label}</p>
-            {fields.map((field) => <FormField field={field} values={values} errors={errors} update={update} />)}
+            {fields.map((field, i) => <FormField key={i} field={field} values={values} errors={errors} update={update} />)}
 
             <button className="self-start border-2 border-ink bg-accent px-6 py-3 font-display text-base text-ink shadow-pixel transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-pixel-lg active:translate-y-0 disabled:cursor-wait disabled:opacity-60"
             type="submit" disabled={status === "sending"}>

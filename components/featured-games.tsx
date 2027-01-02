@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import GameCard from "@/components/game-card";
+import Card from "@/components/card";
 import type { Game } from "@/lib/games";
 import { shuffle } from "@/lib/utils";
 
@@ -15,7 +15,7 @@ export default function FeaturedGames({ games }: { games: Game[] })
 
     return (
         <div className="grid grid-cols-2 gap-4 sm:gap-5">
-            {shown.map((game, i) => <GameCard key={i} game={game} />)}
+            {shown.map((game) => <Card key={game.slug} link={`/games/${game.slug}`} name={game.name} cover={game.cover} />)}
         </div>
     );
 }

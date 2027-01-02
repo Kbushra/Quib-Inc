@@ -22,23 +22,27 @@
 
 .bob { animation: pixel-bob 2.8s ease-in-out infinite; }
 
-.panel
-{
-    min-height: calc(var(--spacing) * 12);
-    background-color: var(--color-paper);
-    border: 2px solid var(--color-ink);
-    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
-
-    font-size: 1rem;
-    color: var(--color-ink);
-    box-shadow: var(--shadow-pixel);
-}
-
 .centred
 {
     display: inline-flex;
     justify-content: center;
     align-items: center;
+}
+
+.custom-border, .panel
+{
+    border: 2px solid var(--color-ink);
+    box-shadow: var(--shadow-pixel);
+}
+
+.panel
+{
+    min-height: calc(var(--spacing) * 12);
+    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+
+    font-size: 1rem;
+    color: var(--color-ink);
+    background-color: var(--color-paper);
 }
 
 .panel:hover

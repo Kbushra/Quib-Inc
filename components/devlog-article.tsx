@@ -9,7 +9,7 @@ export default function DevlogArticle({ post }: { post: DevlogPost }) {
             <div className="px-5 py-9 sm:px-8">
                 <h2 className="text-3xl sm:text-4xl">{post.title}</h2>
                 <p className="mt-3 font-display text-xl text-accent-ink">{post.tagline}</p>
-                <div className="mt-8 flex max-w-3xl flex-col gap-6">
+                <div className="mt-8 flex flex-col gap-6">
                     {post.body}
                 </div>
             </div>
