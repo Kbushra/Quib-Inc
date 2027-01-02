@@ -205,7 +205,7 @@ export const games: Game[] =
         gallery: ["/assets/team-thorn/ninjaghostbuster/boss.png"],
 
         itch: "https://jpft.itch.io/ninja-ghostbuster",
-        download: "/games/undertemmodes/ninjaghostbuster.zip",
+        download: "/games/ninjaghostbuster/ninjaghostbuster.zip",
 
         embed: "/games/ninjaghostbuster/index.html",
         embedWidth: 1336,
