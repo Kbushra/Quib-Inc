@@ -78,13 +78,15 @@
     color: var(--color-muted);
 }
 
-.link
+.link, .link-footer
 {
     text-decoration: underline;
     color: var(--color-ink);
 }
 
-.link:hover
+.link-footer { color: var(--color-paper); }
+
+.link:hover, .link-footer:hover
 {
     color: var(--color-accent);
 }

@@ -3,22 +3,24 @@ import { RateLimiter, hasValidOrigin, clean } from "@/lib/utils";
 
 const rateLimiter = new RateLimiter(60000, 5, 5000);
 
-function emailToken(email: string): string | undefined {
+function emailToken(email: string): string | undefined
+{
     if (email === emails.quib_inc) return process.env.EMAIL_KEY_AAQIB;
     if (email === emails.mediaocre_games) return process.env.EMAIL_KEY_MEDIAOCRE;
     return undefined;
 }
 
-export async function POST(request: Request) {
-    if (!hasValidOrigin(request)) {
+export async function POST(request: Request)
+{
+    if (!hasValidOrigin(request))
         return Response.json({ message: "Invalid request origin." }, { status: 403 });
-    }
 
     if (rateLimiter.rateLimited(request))
     {
-        return Response.json(
+        return Response.json
+        (
             { message: "Request rate limited. Please try again after 60 seconds." },
-            { status: 429, headers: { "Retry-After": "60" } },
+            { status: 429, headers: { "Retry-After": "60" } }
         );
     }
 
@@ -32,7 +34,8 @@ export async function POST(request: Request) {
     const token = emailToken(body.dest);
     if (!token)
     {
-        return Response.json(
+        return Response.json
+        (
             { message: "Someone forgot to set the email token... Email us directly instead." },
             { status: 503 },
         );
@@ -43,12 +46,11 @@ export async function POST(request: Request) {
     const subject = clean(body.subject, 100);
     const content = clean(body.content, 1500, true);
 
-    if (!name || !content) {
+    if (!name || !content)
         return Response.json({ message: "Name and message are required." }, { status: 400 });
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
         return Response.json({ message: "Please enter a valid email." }, { status: 400 });
-    }
 
     try
     {

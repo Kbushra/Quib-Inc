@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PixelSpark } from "@/components/pixel-decor";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
@@ -26,7 +25,6 @@ export default function ProjectsPage() {
                 <div>
                   <h2 className="text-xl">{project.name}</h2>
                 </div>
-                <PixelSpark className="mt-1 h-4 w-4 shrink-0" />
               </div>
               <div className="aspect-[16/9] overflow-hidden bg-line">
                 <img

@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { PixelScene } from "@/components/pixel-decor";
 
 export default function GameEmbed({ src, title }: { src: string; title: string }) {
   const [loaded, setLoaded] = useState(false);
@@ -21,7 +20,6 @@ export default function GameEmbed({ src, title }: { src: string; title: string }
           />
         ) : (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-night p-6 text-center text-paper">
-            <PixelScene className="h-24 w-40 border-2 border-paper/30" />
             <p className="font-display text-xl">Play</p>
             <button
               type="button"

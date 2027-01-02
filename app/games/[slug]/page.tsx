@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GameEmbed from "@/components/game-embed";
-import { PixelSpark } from "@/components/pixel-decor";
 import { games, getGame } from "@/lib/games";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -97,7 +96,6 @@ export default async function GamePage({ params }: Params) {
 
       <section className="mt-16 border-t-2 border-ink pt-12">
         <div className="flex items-center gap-3">
-          <PixelSpark className="h-4 w-4" />
           <h2 className="text-3xl">Project Games</h2>
         </div>
         <div className="mt-6 flex flex-wrap gap-3">

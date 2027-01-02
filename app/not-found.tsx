@@ -1,6 +1,3 @@
-import Link from "next/link";
-import { PixelScene } from "@/components/pixel-decor";
-
 export default function NotFound() {
   return (
     <section className="mx-auto flex min-h-[70svh] max-w-3xl flex-col items-start justify-center px-5 py-20 sm:px-8">

@@ -2,7 +2,8 @@
 
 import type { Track } from "@/lib/tracks";
 
-export default function MusicCard({ track }: { track: Track }) {
+export default function MusicCard({ track }: { track: Track })
+{
     return (
         <div className="panel p-0!">
             <div className="flex items-center justify-between gap-3 border-b-2 border-ink px-1 py-2">
